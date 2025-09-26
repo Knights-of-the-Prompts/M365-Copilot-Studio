@@ -1,6 +1,8 @@
-# Welcome Recruit
+<div align="center">
+    <img src="image-recruit1.png" width="100%" alt="Copilot Studio workshop / lab / sample">
+</div>
 
-![Copilot Studio Agent Academy Recruit](../images/mcs-agent-academy-recruit-banner.png)
+# Welcome Recruit
 
 **Welcome, Recruit.**  
 Your mission—should you choose to accept it—is to master the art of building agents using **Microsoft Copilot Studio**.
